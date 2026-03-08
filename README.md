@@ -15,6 +15,7 @@ This project using **Jest** and generating an **HTML report**.
 `npm install`
 
 ## Folder Structure
+```
 gorest-api-automation/
 │
 ├─ endpoint/            # API wrapper endpoints
@@ -26,6 +27,7 @@ gorest-api-automation/
 ├─ .env                 # environment variables (DO NOT COMMIT REAL TOKEN)
 ├─ jest.config.js       # Jest config with HTML reporter
 └─ package.json
+```
 
 ## RUNNING TESTS
 1. Run all tests
